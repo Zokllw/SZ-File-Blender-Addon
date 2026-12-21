@@ -51,3 +51,4 @@
 
 - Оригинальный аддон: **DeTTK**
 - Встроенная библиотека [`scfile`](https://github.com/onejeuu/sc-file): **onejeuu** (MIT license)
+- ИИ - обновление и всё остальное
