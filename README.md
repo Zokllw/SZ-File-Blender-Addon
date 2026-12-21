@@ -1,6 +1,6 @@
 ﻿# SC-File Blender Addon
 
-`SC-File Blender Addon` - это аддон для Blender, который импортирует ассеты STALCRAFT:X через внутреннюю конвертацию в промежуточные файлы (proxy cache), собран на основе SC-File от onejeuu.
+`SZ-File Blender Addon` - это аддон для Blender, который импортирует ассеты STALZONE через внутреннюю конвертацию в промежуточные файлы (proxy cache), собран на основе SC-File от onejeuu.
 
 ## Что умеет
 
@@ -16,14 +16,13 @@
 
 ## Требования
 
-- Blender `4.0+`.
-- Для готового релизного ZIP из этого репозитория: Windows x64.
+- Blender `5.2+`.
 
 ## Установка
 
-1. Скачайте файл аддона `scfile_blender_addon.zip` из релиза.
+1. Скачайте файл аддона `szfile_blender_addon.zip` из релиза.
 2. Откройте Blender: `Edit -> Preferences -> Add-ons -> Install...`.
-3. Выберите ZIP и включите аддон `SC File Importer`.
+3. Выберите ZIP и включите аддон `SZ File Importer`.
 4. Откройте настройки аддона и задайте `Proxy Directory` (папка для временных файлов).
 
 ## Как пользоваться
@@ -49,25 +48,3 @@
 
 - Материалы в импортированных GLB могут потребовать ручной донастройки в Blender.
 - Если зависимости собраны под другую версию Python/ABI, импорт может не работать (ошибка совместимости окружения Blender).
-
-## Сборка ZIP из исходников
-
-```bash
-python build_addon.py
-```
-
-Готовый архив будет создан в `dist/scfile_blender_addon.zip`.
-
-Рекомендуется запускать сборку через Python из вашей версии Blender (ABI подхватится автоматически):
-
-```bash
-"C:\Program Files\Blender Foundation\Blender 5.1\5.1\python\bin\python.exe" build_addon.py --pip-python "C:\Program Files\Blender Foundation\Blender 5.1\5.1\python\bin\python.exe"
-```
-
-Если нужно вручную переопределить wheel-теги, используйте:
-
-```bash
-python build_addon.py --target-python 3.13 --target-abi cp313 --target-platform win_amd64
-```
-
-P.S. Я тут новичОк, пользоваться гит не умею, проект сделан через нейронку, вопросы и притензии принимаются в ТГ @TeamDima
