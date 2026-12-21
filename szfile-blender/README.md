@@ -1,6 +1,6 @@
 # SZ-File Blender Addon
 
-Blender importer for STALCRAFT assets.
+Blender importer for STALZONE assets.
 
 Supported formats:
 
