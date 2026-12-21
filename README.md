@@ -11,6 +11,9 @@
 - изображения: `.mic`
 - архивы текстур: `.texarr`
 
+STALZONE\modassets\assets\stalker\models - модели
+
+
 ## Возможности
 
 - импорт через `File -> Import` и Drag and Drop;
