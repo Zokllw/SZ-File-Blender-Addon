@@ -1,8 +1,9 @@
 ﻿# SZ-File Blender Addon
 
 Импорт ассетов STALZONE / STALCRAFT в Blender.
-
 Аддон конвертирует игровые форматы во временный proxy cache и загружает результат в сцену Blender.
+
+Не знаю зачем этот аддон когда есть [`scfile`](https://github.com/onejeuu/sc-file) который лучше и круче :P
 
 ## Поддерживаемые форматы
 
