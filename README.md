@@ -50,5 +50,4 @@
 ## Авторы
 
 - Оригинальный аддон: **DeTTK**
-- Обновление до новой версии: **Zokllw**
 - Встроенная библиотека [`scfile`](https://github.com/onejeuu/sc-file): **onejeuu** (MIT license)
